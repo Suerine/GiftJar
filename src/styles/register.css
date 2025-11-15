@@ -1,0 +1,138 @@
+/* General Page Styling */
+body {
+  background-color: white;
+  font-family: 'Poppins', sans-serif;
+  color: black;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Center the section */
+section {
+  background-color: white; /* Secondary color */
+  padding: 1rem 2rem;
+  border: 1px solid #F87B1B;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  width: 90%;
+  max-width: 420px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: black;
+}
+
+/* ==== Form Elements ==== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+label {
+  font-weight: 600;
+  color: black;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+input {
+  padding: 0.7rem 0.9rem;
+  border: 1px solid #F3C623;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+/* ==== Icon Colors ==== */
+.valid svg {
+  color: #22c55e; /* green */
+}
+
+.invalid svg {
+  color: #ef4444; /* red */
+}
+
+.hide {
+  display: none;
+}
+
+/* ==== Info & Error Messages ==== */
+.instructions {
+  background: #e0f2fe;
+  color: #0369a1;
+  border-radius: 0.5rem;
+  padding: 0.6rem;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+
+  /* Animation setup */
+  opacity: 1;
+  transform: translateY(0);
+  max-height: 200px;
+  overflow: hidden;
+  transition: opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1),
+            transform 0.6s cubic-bezier(0.4, 0, 0.2, 1),
+            max-height 0.6s ease;
+}
+
+/* Smoothly fade out + slide up when hidden */
+.offscreen {
+  opacity: 0;
+  transform: translateY(-10px);
+  max-height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.errmsg {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  padding: 0.6rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+span.line {
+  display: inline-block;
+  margin-left: 0.25rem;
+  font-size: 0.9rem;
+  color: #3b82f6;
+  cursor: pointer;
+}
+
+.google-login-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.google-login-wrapper > div {
+  border-radius: 12px !important;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.google-login-wrapper > div:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}

@@ -1,0 +1,74 @@
+/* src/components/WelcomeScreen.css */
+body {
+  background-color: white;
+  font-family: 'Poppins', sans-serif;
+  color: black;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.welcome-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(140deg, #FFFFFF, #ff9d53);
+  color: black;
+  font-family: 'Poppins', sans-serif;
+}
+
+.welcome-card {
+  background: rgba(255, 255, 255, 0.848);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 2.5rem;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  max-width: 400px;
+  width: 90%;
+  animation: fadeIn 0.8s ease;
+}
+
+.welcome-title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.welcome-message {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  color: black
+}
+
+.welcome-button {
+  background: #fff;
+  color: #7b2ff7;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.welcome-button:hover {
+  background: #f107a3;
+  color: #fff;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
